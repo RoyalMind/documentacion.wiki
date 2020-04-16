@@ -1,1 +1,1 @@
-# Bienvenido a la wiki de RoyalMind!
+# Documentación de RoyalMind
